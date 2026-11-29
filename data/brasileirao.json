@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:18:04.430Z",
+  "updatedAt": "2026-11-29T02:19:20.892Z",
   "competitionName": "Campeonato Brasileiro 2026",
   "round": {
     "number": 37,
@@ -129,20 +129,20 @@
         "shortName": "BAH",
         "badge": "https://s.sde.globo.com/media/organizations/2018/03/11/bahia.svg"
       },
-      "points": 54,
-      "matches": 36,
-      "wins": 14,
+      "points": 57,
+      "matches": 37,
+      "wins": 15,
       "draws": 12,
       "losses": 10,
-      "goalsFor": 50,
-      "goalsAgainst": 46,
-      "goalDifference": 4,
+      "goalsFor": 52,
+      "goalsAgainst": 47,
+      "goalDifference": 5,
       "recentForm": [
-        "D",
         "W",
         "L",
         "D",
-        "L"
+        "L",
+        "W"
       ]
     },
     {
@@ -314,19 +314,19 @@
         "badge": "https://s.sde.globo.com/media/organizations/2019/02/04/botafogo-svg.svg"
       },
       "points": 43,
-      "matches": 36,
+      "matches": 37,
       "wins": 11,
       "draws": 10,
-      "losses": 15,
-      "goalsFor": 47,
-      "goalsAgainst": 58,
-      "goalDifference": -11,
+      "losses": 16,
+      "goalsFor": 48,
+      "goalsAgainst": 60,
+      "goalDifference": -12,
       "recentForm": [
-        "L",
         "L",
         "W",
         "L",
-        "D"
+        "D",
+        "L"
       ]
     },
     {
@@ -530,7 +530,7 @@
       "id": 346272,
       "round": 37,
       "dateTime": "2026-11-28T21:00",
-      "status": "scheduled",
+      "status": "finished",
       "venue": "Nilton Santos (Engenhão)",
       "home": {
         "name": "Botafogo",
@@ -542,8 +542,8 @@
         "shortName": "BAH",
         "badge": "https://s.sde.globo.com/media/organizations/2018/03/11/bahia.svg"
       },
-      "scoreHome": null,
-      "scoreAway": null
+      "scoreHome": 1,
+      "scoreAway": 2
     },
     {
       "id": 346278,
