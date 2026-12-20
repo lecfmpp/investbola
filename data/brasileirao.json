@@ -1,12 +1,131 @@
 {
-  "updatedAt": "2026-12-19T22:31:12.224Z",
-  "competitionName": "Campeonato Brasileiro 2026",
+  "updatedAt": "2026-12-20T01:25:10.937Z",
+  "competitionName": "Campeonato Brasileiro 2027",
   "round": {
-    "number": 38,
+    "number": 1,
     "total": 38,
-    "label": "38a rodada"
+    "label": "1a rodada"
   },
   "standings": [
+    {
+      "position": 1,
+      "team": {
+        "name": "Athletico-PR",
+        "shortName": "CAP",
+        "badge": "https://s.sde.globo.com/media/organizations/2026/01/07/Athletico-PR.svg"
+      },
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
+    },
+    {
+      "position": 1,
+      "team": {
+        "name": "Atlético-MG",
+        "shortName": "CAM",
+        "badge": "https://s.sde.globo.com/media/organizations/2018/03/10/atletico-mg.svg"
+      },
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
+    },
+    {
+      "position": 1,
+      "team": {
+        "name": "Bahia",
+        "shortName": "BAH",
+        "badge": "https://s.sde.globo.com/media/organizations/2018/03/11/bahia.svg"
+      },
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
+    },
+    {
+      "position": 1,
+      "team": {
+        "name": "Bragantino",
+        "shortName": "RBB",
+        "badge": "https://s.sde.globo.com/media/organizations/2021/06/28/bragantino.svg"
+      },
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
+    },
+    {
+      "position": 1,
+      "team": {
+        "name": "Corinthians",
+        "shortName": "COR",
+        "badge": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
+      },
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
+    },
+    {
+      "position": 1,
+      "team": {
+        "name": "Coritiba",
+        "shortName": "CFC",
+        "badge": "https://s.sde.globo.com/media/organizations/2018/03/11/coritiba.svg"
+      },
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
+    },
+    {
+      "position": 1,
+      "team": {
+        "name": "Cruzeiro",
+        "shortName": "CRU",
+        "badge": "https://s.sde.globo.com/media/organizations/2021/02/13/cruzeiro_2021.svg"
+      },
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
+    },
     {
       "position": 1,
       "team": {
@@ -14,650 +133,411 @@
         "shortName": "FLA",
         "badge": "https://s.sde.globo.com/media/organizations/2018/04/10/Flamengo-2018.svg"
       },
-      "points": 82,
-      "matches": 38,
-      "wins": 24,
-      "draws": 10,
-      "losses": 4,
-      "goalsFor": 76,
-      "goalsAgainst": 33,
-      "goalDifference": 43,
-      "recentForm": [
-        "W",
-        "W",
-        "D",
-        "D",
-        "D"
-      ]
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
     },
     {
-      "position": 2,
-      "team": {
-        "name": "Palmeiras",
-        "shortName": "PAL",
-        "badge": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
-      },
-      "points": 75,
-      "matches": 38,
-      "wins": 21,
-      "draws": 12,
-      "losses": 5,
-      "goalsFor": 65,
-      "goalsAgainst": 30,
-      "goalDifference": 35,
-      "recentForm": [
-        "W",
-        "L",
-        "D",
-        "L",
-        "D"
-      ]
-    },
-    {
-      "position": 3,
-      "team": {
-        "name": "Cruzeiro",
-        "shortName": "CRU",
-        "badge": "https://s.sde.globo.com/media/organizations/2021/02/13/cruzeiro_2021.svg"
-      },
-      "points": 72,
-      "matches": 38,
-      "wins": 22,
-      "draws": 6,
-      "losses": 10,
-      "goalsFor": 63,
-      "goalsAgainst": 52,
-      "goalDifference": 11,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "position": 4,
+      "position": 1,
       "team": {
         "name": "Fluminense",
         "shortName": "FLU",
         "badge": "https://s.sde.globo.com/media/organizations/2018/03/11/fluminense.svg"
       },
-      "points": 63,
-      "matches": 38,
-      "wins": 18,
-      "draws": 9,
-      "losses": 11,
-      "goalsFor": 58,
-      "goalsAgainst": 45,
-      "goalDifference": 13,
-      "recentForm": [
-        "W",
-        "W",
-        "W",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "position": 5,
-      "team": {
-        "name": "Bahia",
-        "shortName": "BAH",
-        "badge": "https://s.sde.globo.com/media/organizations/2018/03/11/bahia.svg"
-      },
-      "points": 60,
-      "matches": 38,
-      "wins": 16,
-      "draws": 12,
-      "losses": 10,
-      "goalsFor": 54,
-      "goalsAgainst": 48,
-      "goalDifference": 6,
-      "recentForm": [
-        "L",
-        "D",
-        "L",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "position": 6,
-      "team": {
-        "name": "Athletico-PR",
-        "shortName": "CAP",
-        "badge": "https://s.sde.globo.com/media/organizations/2026/01/07/Athletico-PR.svg"
-      },
-      "points": 58,
-      "matches": 38,
-      "wins": 16,
-      "draws": 10,
-      "losses": 12,
-      "goalsFor": 57,
-      "goalsAgainst": 51,
-      "goalDifference": 6,
-      "recentForm": [
-        "L",
-        "L",
-        "W",
-        "L",
-        "D"
-      ]
-    },
-    {
-      "position": 7,
-      "team": {
-        "name": "Santos",
-        "shortName": "SAN",
-        "badge": "https://s.sde.globo.com/media/organizations/2018/03/12/santos.svg"
-      },
-      "points": 56,
-      "matches": 38,
-      "wins": 15,
-      "draws": 11,
-      "losses": 12,
-      "goalsFor": 58,
-      "goalsAgainst": 53,
-      "goalDifference": 5,
-      "recentForm": [
-        "L",
-        "W",
-        "L",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "position": 8,
-      "team": {
-        "name": "Bragantino",
-        "shortName": "RBB",
-        "badge": "https://s.sde.globo.com/media/organizations/2021/06/28/bragantino.svg"
-      },
-      "points": 53,
-      "matches": 38,
-      "wins": 15,
-      "draws": 8,
-      "losses": 15,
-      "goalsFor": 48,
-      "goalsAgainst": 43,
-      "goalDifference": 5,
-      "recentForm": [
-        "W",
-        "L",
-        "W",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "position": 9,
-      "team": {
-        "name": "Vasco",
-        "shortName": "VAS",
-        "badge": "https://s.sde.globo.com/media/organizations/2021/09/04/vasco_SVG.svg"
-      },
-      "points": 53,
-      "matches": 38,
-      "wins": 15,
-      "draws": 8,
-      "losses": 15,
-      "goalsFor": 52,
-      "goalsAgainst": 52,
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
       "goalDifference": 0,
-      "recentForm": [
-        "W",
-        "W",
-        "L",
-        "W",
-        "W"
-      ]
+      "recentForm": []
     },
     {
-      "position": 10,
+      "position": 1,
       "team": {
-        "name": "Atlético-MG",
-        "shortName": "CAM",
-        "badge": "https://s.sde.globo.com/media/organizations/2018/03/10/atletico-mg.svg"
+        "name": "Fortaleza",
+        "shortName": "FOR",
+        "badge": "https://s.sde.globo.com/media/organizations/2021/09/19/Fortaleza_2021_1.svg"
       },
-      "points": 52,
-      "matches": 38,
-      "wins": 14,
-      "draws": 10,
-      "losses": 14,
-      "goalsFor": 46,
-      "goalsAgainst": 45,
-      "goalDifference": 1,
-      "recentForm": [
-        "L",
-        "D",
-        "D",
-        "L",
-        "L"
-      ]
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
     },
     {
-      "position": 11,
-      "team": {
-        "name": "São Paulo",
-        "shortName": "SAO",
-        "badge": "https://s.sde.globo.com/media/organizations/2018/03/11/sao-paulo.svg"
-      },
-      "points": 49,
-      "matches": 38,
-      "wins": 13,
-      "draws": 10,
-      "losses": 15,
-      "goalsFor": 44,
-      "goalsAgainst": 43,
-      "goalDifference": 1,
-      "recentForm": [
-        "D",
-        "L",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    {
-      "position": 12,
-      "team": {
-        "name": "Corinthians",
-        "shortName": "COR",
-        "badge": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
-      },
-      "points": 47,
-      "matches": 38,
-      "wins": 12,
-      "draws": 11,
-      "losses": 15,
-      "goalsFor": 47,
-      "goalsAgainst": 44,
-      "goalDifference": 3,
-      "recentForm": [
-        "D",
-        "W",
-        "D",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "position": 13,
-      "team": {
-        "name": "Coritiba",
-        "shortName": "CFC",
-        "badge": "https://s.sde.globo.com/media/organizations/2018/03/11/coritiba.svg"
-      },
-      "points": 47,
-      "matches": 38,
-      "wins": 12,
-      "draws": 11,
-      "losses": 15,
-      "goalsFor": 44,
-      "goalsAgainst": 55,
-      "goalDifference": -11,
-      "recentForm": [
-        "L",
-        "L",
-        "W",
-        "D",
-        "D"
-      ]
-    },
-    {
-      "position": 14,
-      "team": {
-        "name": "Vitória",
-        "shortName": "VIT",
-        "badge": "https://s.sde.globo.com/media/organizations/2025/12/18/Vitoria_2025.svg"
-      },
-      "points": 44,
-      "matches": 38,
-      "wins": 12,
-      "draws": 8,
-      "losses": 18,
-      "goalsFor": 44,
-      "goalsAgainst": 60,
-      "goalDifference": -16,
-      "recentForm": [
-        "L",
-        "W",
-        "W",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "position": 15,
-      "team": {
-        "name": "Mirassol",
-        "shortName": "MIR",
-        "badge": "https://s.sde.globo.com/media/organizations/2026/07/17/MIrassol.svg"
-      },
-      "points": 44,
-      "matches": 38,
-      "wins": 11,
-      "draws": 11,
-      "losses": 16,
-      "goalsFor": 42,
-      "goalsAgainst": 50,
-      "goalDifference": -8,
-      "recentForm": [
-        "W",
-        "D",
-        "L",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "position": 16,
+      "position": 1,
       "team": {
         "name": "Grêmio",
         "shortName": "GRE",
         "badge": "https://s.sde.globo.com/media/organizations/2018/03/12/gremio.svg"
       },
-      "points": 44,
-      "matches": 38,
-      "wins": 11,
-      "draws": 11,
-      "losses": 16,
-      "goalsFor": 42,
-      "goalsAgainst": 50,
-      "goalDifference": -8,
-      "recentForm": [
-        "L",
-        "D",
-        "W",
-        "L",
-        "W"
-      ]
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
     },
     {
-      "position": 17,
+      "position": 1,
       "team": {
-        "name": "Botafogo",
-        "shortName": "BOT",
-        "badge": "https://s.sde.globo.com/media/organizations/2019/02/04/botafogo-svg.svg"
+        "name": "Juventude",
+        "shortName": "JUV",
+        "badge": "https://s.sde.globo.com/media/organizations/2021/04/29/Juventude-2021-01.svg"
       },
-      "points": 43,
-      "matches": 38,
-      "wins": 11,
-      "draws": 10,
-      "losses": 17,
-      "goalsFor": 48,
-      "goalsAgainst": 64,
-      "goalDifference": -16,
-      "recentForm": [
-        "W",
-        "L",
-        "D",
-        "L",
-        "L"
-      ]
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
     },
     {
-      "position": 18,
+      "position": 1,
       "team": {
-        "name": "Internacional",
-        "shortName": "INT",
-        "badge": "https://s.sde.globo.com/media/organizations/2018/03/11/internacional.svg"
+        "name": "Mirassol",
+        "shortName": "MIR",
+        "badge": "https://s.sde.globo.com/media/organizations/2026/07/17/MIrassol.svg"
       },
-      "points": 41,
-      "matches": 38,
-      "wins": 10,
-      "draws": 11,
-      "losses": 17,
-      "goalsFor": 44,
-      "goalsAgainst": 52,
-      "goalDifference": -8,
-      "recentForm": [
-        "W",
-        "L",
-        "L",
-        "W",
-        "L"
-      ]
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
     },
     {
-      "position": 19,
+      "position": 1,
       "team": {
-        "name": "Remo",
-        "shortName": "REM",
-        "badge": "https://s.sde.globo.com/media/organizations/2021/02/25/Remo-PA.svg"
+        "name": "Novorizontino",
+        "shortName": "NOV",
+        "badge": "https://s.sde.globo.com/media/organizations/2019/01/08/Novohorizontino.svg"
       },
-      "points": 32,
-      "matches": 38,
-      "wins": 7,
-      "draws": 11,
-      "losses": 20,
-      "goalsFor": 42,
-      "goalsAgainst": 67,
-      "goalDifference": -25,
-      "recentForm": [
-        "L",
-        "W",
-        "L",
-        "L",
-        "L"
-      ]
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
     },
     {
-      "position": 20,
+      "position": 1,
       "team": {
-        "name": "Chapecoense",
-        "shortName": "CHA",
-        "badge": "https://s.sde.globo.com/media/organizations/2021/06/21/CHAPECOENSE-2018.svg"
+        "name": "Palmeiras",
+        "shortName": "PAL",
+        "badge": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
       },
-      "points": 25,
-      "matches": 38,
-      "wins": 5,
-      "draws": 10,
-      "losses": 23,
-      "goalsFor": 37,
-      "goalsAgainst": 74,
-      "goalDifference": -37,
-      "recentForm": [
-        "L",
-        "L",
-        "L",
-        "W",
-        "D"
-      ]
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
+    },
+    {
+      "position": 1,
+      "team": {
+        "name": "Santos",
+        "shortName": "SAN",
+        "badge": "https://s.sde.globo.com/media/organizations/2018/03/12/santos.svg"
+      },
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
+    },
+    {
+      "position": 1,
+      "team": {
+        "name": "São Paulo",
+        "shortName": "SAO",
+        "badge": "https://s.sde.globo.com/media/organizations/2018/03/11/sao-paulo.svg"
+      },
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
+    },
+    {
+      "position": 1,
+      "team": {
+        "name": "Vasco",
+        "shortName": "VAS",
+        "badge": "https://s.sde.globo.com/media/organizations/2021/09/04/vasco_SVG.svg"
+      },
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
+    },
+    {
+      "position": 1,
+      "team": {
+        "name": "Vila Nova",
+        "shortName": "VNO",
+        "badge": "https://s.sde.globo.com/media/organizations/2021/04/07/vilanova.svg"
+      },
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
+    },
+    {
+      "position": 1,
+      "team": {
+        "name": "Vitória",
+        "shortName": "VIT",
+        "badge": "https://s.sde.globo.com/media/organizations/2025/12/18/Vitoria_2025.svg"
+      },
+      "points": 0,
+      "matches": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0,
+      "recentForm": []
     }
   ],
   "matches": [
     {
-      "id": 346245,
-      "round": 38,
-      "dateTime": "2026-12-02T21:30",
-      "status": "finished",
-      "venue": "Maracanã",
+      "id": 361000,
+      "round": 1,
+      "dateTime": "2027-01-27T12:00",
+      "status": "scheduled",
+      "venue": null,
       "home": {
-        "name": "Flamengo",
-        "shortName": "FLA",
-        "badge": "https://s.sde.globo.com/media/organizations/2018/04/10/Flamengo-2018.svg"
-      },
-      "away": {
-        "name": "Chapecoense",
-        "shortName": "CHA",
-        "badge": "https://s.sde.globo.com/media/organizations/2021/06/21/CHAPECOENSE-2018.svg"
-      },
-      "scoreHome": 0,
-      "scoreAway": 0
-    },
-    {
-      "id": 346246,
-      "round": 38,
-      "dateTime": "2026-12-02T21:30",
-      "status": "finished",
-      "venue": "São Januário",
-      "home": {
-        "name": "Vasco",
-        "shortName": "VAS",
-        "badge": "https://s.sde.globo.com/media/organizations/2021/09/04/vasco_SVG.svg"
-      },
-      "away": {
-        "name": "Vitória",
-        "shortName": "VIT",
-        "badge": "https://s.sde.globo.com/media/organizations/2025/12/18/Vitoria_2025.svg"
-      },
-      "scoreHome": 3,
-      "scoreAway": 0
-    },
-    {
-      "id": 346247,
-      "round": 38,
-      "dateTime": "2026-12-02T21:30",
-      "status": "finished",
-      "venue": "Vila Belmiro",
-      "home": {
-        "name": "Santos",
-        "shortName": "SAN",
-        "badge": "https://s.sde.globo.com/media/organizations/2018/03/12/santos.svg"
-      },
-      "away": {
-        "name": "Botafogo",
-        "shortName": "BOT",
-        "badge": "https://s.sde.globo.com/media/organizations/2019/02/04/botafogo-svg.svg"
-      },
-      "scoreHome": 4,
-      "scoreAway": 0
-    },
-    {
-      "id": 346248,
-      "round": 38,
-      "dateTime": "2026-12-02T21:30",
-      "status": "finished",
-      "venue": "Nubank Parque",
-      "home": {
-        "name": "Palmeiras",
-        "shortName": "PAL",
-        "badge": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
-      },
-      "away": {
-        "name": "Coritiba",
-        "shortName": "CFC",
-        "badge": "https://s.sde.globo.com/media/organizations/2018/03/11/coritiba.svg"
-      },
-      "scoreHome": 1,
-      "scoreAway": 1
-    },
-    {
-      "id": 346249,
-      "round": 38,
-      "dateTime": "2026-12-02T21:30",
-      "status": "finished",
-      "venue": "Cícero de Souza Marques",
-      "home": {
-        "name": "Bragantino",
-        "shortName": "RBB",
-        "badge": "https://s.sde.globo.com/media/organizations/2021/06/28/bragantino.svg"
-      },
-      "away": {
         "name": "Fluminense",
         "shortName": "FLU",
         "badge": "https://s.sde.globo.com/media/organizations/2018/03/11/fluminense.svg"
-      },
-      "scoreHome": 2,
-      "scoreAway": 1
-    },
-    {
-      "id": 346250,
-      "round": 38,
-      "dateTime": "2026-12-02T21:30",
-      "status": "finished",
-      "venue": "Mineirão",
-      "home": {
-        "name": "Cruzeiro",
-        "shortName": "CRU",
-        "badge": "https://s.sde.globo.com/media/organizations/2021/02/13/cruzeiro_2021.svg"
-      },
-      "away": {
-        "name": "Internacional",
-        "shortName": "INT",
-        "badge": "https://s.sde.globo.com/media/organizations/2018/03/11/internacional.svg"
-      },
-      "scoreHome": 3,
-      "scoreAway": 2
-    },
-    {
-      "id": 346251,
-      "round": 38,
-      "dateTime": "2026-12-02T21:30",
-      "status": "finished",
-      "venue": "Arena do Grêmio",
-      "home": {
-        "name": "Grêmio",
-        "shortName": "GRE",
-        "badge": "https://s.sde.globo.com/media/organizations/2018/03/12/gremio.svg"
       },
       "away": {
         "name": "Mirassol",
         "shortName": "MIR",
         "badge": "https://s.sde.globo.com/media/organizations/2026/07/17/MIrassol.svg"
       },
-      "scoreHome": 1,
-      "scoreAway": 0
+      "scoreHome": null,
+      "scoreAway": null
     },
     {
-      "id": 346252,
-      "round": 38,
-      "dateTime": "2026-12-02T21:30",
-      "status": "finished",
-      "venue": "Arena da Baixada",
+      "id": 361001,
+      "round": 1,
+      "dateTime": "2027-01-27T12:00",
+      "status": "scheduled",
+      "venue": null,
       "home": {
-        "name": "Athletico-PR",
-        "shortName": "CAP",
-        "badge": "https://s.sde.globo.com/media/organizations/2026/01/07/Athletico-PR.svg"
-      },
-      "away": {
-        "name": "São Paulo",
-        "shortName": "SAO",
-        "badge": "https://s.sde.globo.com/media/organizations/2018/03/11/sao-paulo.svg"
-      },
-      "scoreHome": 1,
-      "scoreAway": 1
-    },
-    {
-      "id": 346253,
-      "round": 38,
-      "dateTime": "2026-12-02T21:30",
-      "status": "finished",
-      "venue": "Arena Fonte Nova",
-      "home": {
-        "name": "Bahia",
-        "shortName": "BAH",
-        "badge": "https://s.sde.globo.com/media/organizations/2018/03/11/bahia.svg"
-      },
-      "away": {
-        "name": "Atlético-MG",
-        "shortName": "CAM",
-        "badge": "https://s.sde.globo.com/media/organizations/2018/03/10/atletico-mg.svg"
-      },
-      "scoreHome": 2,
-      "scoreAway": 1
-    },
-    {
-      "id": 346254,
-      "round": 38,
-      "dateTime": "2026-12-02T21:30",
-      "status": "finished",
-      "venue": "Mangueirão",
-      "home": {
-        "name": "Remo",
-        "shortName": "REM",
-        "badge": "https://s.sde.globo.com/media/organizations/2021/02/25/Remo-PA.svg"
+        "name": "Vasco",
+        "shortName": "VAS",
+        "badge": "https://s.sde.globo.com/media/organizations/2021/09/04/vasco_SVG.svg"
       },
       "away": {
         "name": "Corinthians",
         "shortName": "COR",
         "badge": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
       },
-      "scoreHome": 0,
-      "scoreAway": 3
+      "scoreHome": null,
+      "scoreAway": null
+    },
+    {
+      "id": 361002,
+      "round": 1,
+      "dateTime": "2027-01-27T12:00",
+      "status": "scheduled",
+      "venue": null,
+      "home": {
+        "name": "Palmeiras",
+        "shortName": "PAL",
+        "badge": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
+      },
+      "away": {
+        "name": "Fortaleza",
+        "shortName": "FOR",
+        "badge": "https://s.sde.globo.com/media/organizations/2021/09/19/Fortaleza_2021_1.svg"
+      },
+      "scoreHome": null,
+      "scoreAway": null
+    },
+    {
+      "id": 361003,
+      "round": 1,
+      "dateTime": "2027-01-27T12:00",
+      "status": "scheduled",
+      "venue": null,
+      "home": {
+        "name": "São Paulo",
+        "shortName": "SAO",
+        "badge": "https://s.sde.globo.com/media/organizations/2018/03/11/sao-paulo.svg"
+      },
+      "away": {
+        "name": "Bahia",
+        "shortName": "BAH",
+        "badge": "https://s.sde.globo.com/media/organizations/2018/03/11/bahia.svg"
+      },
+      "scoreHome": null,
+      "scoreAway": null
+    },
+    {
+      "id": 361004,
+      "round": 1,
+      "dateTime": "2027-01-27T12:00",
+      "status": "scheduled",
+      "venue": null,
+      "home": {
+        "name": "Novorizontino",
+        "shortName": "NOV",
+        "badge": "https://s.sde.globo.com/media/organizations/2019/01/08/Novohorizontino.svg"
+      },
+      "away": {
+        "name": "Coritiba",
+        "shortName": "CFC",
+        "badge": "https://s.sde.globo.com/media/organizations/2018/03/11/coritiba.svg"
+      },
+      "scoreHome": null,
+      "scoreAway": null
+    },
+    {
+      "id": 361005,
+      "round": 1,
+      "dateTime": "2027-01-27T12:00",
+      "status": "scheduled",
+      "venue": null,
+      "home": {
+        "name": "Atlético-MG",
+        "shortName": "CAM",
+        "badge": "https://s.sde.globo.com/media/organizations/2018/03/10/atletico-mg.svg"
+      },
+      "away": {
+        "name": "Juventude",
+        "shortName": "JUV",
+        "badge": "https://s.sde.globo.com/media/organizations/2021/04/29/Juventude-2021-01.svg"
+      },
+      "scoreHome": null,
+      "scoreAway": null
+    },
+    {
+      "id": 361006,
+      "round": 1,
+      "dateTime": "2027-01-27T12:00",
+      "status": "scheduled",
+      "venue": null,
+      "home": {
+        "name": "Grêmio",
+        "shortName": "GRE",
+        "badge": "https://s.sde.globo.com/media/organizations/2018/03/12/gremio.svg"
+      },
+      "away": {
+        "name": "Bragantino",
+        "shortName": "RBB",
+        "badge": "https://s.sde.globo.com/media/organizations/2021/06/28/bragantino.svg"
+      },
+      "scoreHome": null,
+      "scoreAway": null
+    },
+    {
+      "id": 361007,
+      "round": 1,
+      "dateTime": "2027-01-27T12:00",
+      "status": "scheduled",
+      "venue": null,
+      "home": {
+        "name": "Athletico-PR",
+        "shortName": "CAP",
+        "badge": "https://s.sde.globo.com/media/organizations/2026/01/07/Athletico-PR.svg"
+      },
+      "away": {
+        "name": "Santos",
+        "shortName": "SAN",
+        "badge": "https://s.sde.globo.com/media/organizations/2018/03/12/santos.svg"
+      },
+      "scoreHome": null,
+      "scoreAway": null
+    },
+    {
+      "id": 361008,
+      "round": 1,
+      "dateTime": "2027-01-27T12:00",
+      "status": "scheduled",
+      "venue": null,
+      "home": {
+        "name": "Vitória",
+        "shortName": "VIT",
+        "badge": "https://s.sde.globo.com/media/organizations/2025/12/18/Vitoria_2025.svg"
+      },
+      "away": {
+        "name": "Cruzeiro",
+        "shortName": "CRU",
+        "badge": "https://s.sde.globo.com/media/organizations/2021/02/13/cruzeiro_2021.svg"
+      },
+      "scoreHome": null,
+      "scoreAway": null
+    },
+    {
+      "id": 361009,
+      "round": 1,
+      "dateTime": "2027-01-27T12:00",
+      "status": "scheduled",
+      "venue": null,
+      "home": {
+        "name": "Vila Nova",
+        "shortName": "VNO",
+        "badge": "https://s.sde.globo.com/media/organizations/2021/04/07/vilanova.svg"
+      },
+      "away": {
+        "name": "Flamengo",
+        "shortName": "FLA",
+        "badge": "https://s.sde.globo.com/media/organizations/2018/04/10/Flamengo-2018.svg"
+      },
+      "scoreHome": null,
+      "scoreAway": null
     }
   ]
 }
